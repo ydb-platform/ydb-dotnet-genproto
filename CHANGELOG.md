@@ -1,3 +1,4 @@
+## v1.4.2
 - Updated YDB API protos with snapshot hashes in ListEndpoints and vector k-means tree indexes.
 
 ## v1.4.1
