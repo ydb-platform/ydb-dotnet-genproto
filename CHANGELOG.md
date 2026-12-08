@@ -1,3 +1,5 @@
+- Updated YDB API protos with snapshot hashes in ListEndpoints and vector k-means tree indexes.
+
 ## v1.4.1
 - Updated YDB Query API protos with affected-row collection and statistics.
 
